@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.zip
+*.crdownload
+*.part
+followers_and_following/
+followers*.json
+following*.json
+*-not-following-back-*.csv
